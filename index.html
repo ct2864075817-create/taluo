@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Arcana Flow｜手势塔罗抽牌</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Noto+Sans+SC:wght@300;400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app-shell"></div>
+    <main class="app">
+      <header class="hero">
+        <p class="eyebrow">ARCANA FLOW</p>
+        <h1>手势抽牌 · 专业塔罗体验</h1>
+        <p class="subtitle">
+          按住牌面并向左右或上方滑动，完成一次具有仪式感的抽牌流程。
+        </p>
+      </header>
+
+      <section class="stage" aria-label="抽牌区域">
+        <div class="constellation" aria-hidden="true"></div>
+        <div class="deck" id="deck" aria-live="polite"></div>
+        <div class="hint">拖拽顶牌并释放：↖ / ← / → 抽牌</div>
+      </section>
+
+      <section class="spread-panel" aria-label="抽牌结果">
+        <div class="panel-header">
+          <h2>你的三张指引牌</h2>
+          <button id="resetBtn" class="ghost-btn" type="button">重新洗牌</button>
+        </div>
+        <div class="spread-grid" id="spreadGrid"></div>
+      </section>
+    </main>
+
+    <dialog id="cardDialog" class="card-dialog">
+      <article id="dialogContent"></article>
+      <button id="closeDialog" class="ghost-btn" type="button">关闭</button>
+    </dialog>
+
+    <script src="script.js"></script>
+  </body>
+</html>
